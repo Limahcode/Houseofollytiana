@@ -1,0 +1,28 @@
+# Tasks - HouseOfOllytiana Fashion Store Development
+
+- `[x]` Configure environment and database
+  - `[x]` Add `WHATSAPP_PHONE_NUMBER=2348025034999` and `SHIPPING_FEE=3000` to `.env`
+  - `[x]` Run database migrations (`php artisan migrate`)
+- `[x]` Create product assets and seeder
+  - `[x]` Generate mock fashion product images using `generate_image` and store them in `public/images/products/`
+  - `[x]` Create `ProductSeeder.php` with 6 Ankara products
+  - `[x]` Update `DatabaseSeeder.php` and seed database
+- `[x]` Create configuration, routes, and controllers
+  - `[x]` Create `config/ollytiana.php`
+  - `[x]` Define routes in `routes/web.php`
+  - `[x]` Create `ProductController.php`
+  - `[x]` Create `CartController.php`
+  - `[x]` Create `CheckoutController.php`
+- `[x]` Develop views using Tailwind CSS & elegant design
+  - `[x]` Create layout template `resources/views/layouts/app.blade.php` (fonts, header, footer, responsive styling)
+  - `[x]` Create catalog view `resources/views/products/index.blade.php`
+  - `[x]` Create detail view `resources/views/products/show.blade.php`
+  - `[x]` Create cart view `resources/views/cart/index.blade.php`
+  - `[x]` Create checkout view `resources/views/checkout/index.blade.php`
+  - `[x]` Create redirect/success view `resources/views/checkout/redirect.blade.php`
+- `[x]` Write and run tests
+  - `[x]` Write `tests/Feature/CartTest.php`
+  - `[x]` Write `tests/Feature/CheckoutTest.php`
+  - `[x]` Run automated tests (`php artisan test`)
+- `[x]` Manual verification
+  - `[x]` Verify pages load, cart adds items, checkout saves to DB, and WhatsApp redirect URL is generated perfectly
